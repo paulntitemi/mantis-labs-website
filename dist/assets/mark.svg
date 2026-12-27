@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="333 151 586 526" role="img" aria-label="Màntis geometric praying mantis emblem">
+  <!-- Vector tracing of the supplied MANTIS blueprint: antennae, eyes,
+       central body and two symmetrical angular wing segments. -->
+  <defs>
+    <g id="half" fill="none" stroke="#f0f6f8" stroke-width="9" stroke-linejoin="miter" stroke-linecap="round">
+      <path d="M626 661 516 338 345 623 426 580 516 453 626 661Z"/>
+      <path d="M516 338 516 453 345 623M516 338 601 516 626 661"/>
+      <path d="M602 516 601 388 588 368 581 338C560 323 555 300 568 284C580 270 595 275 602 289C615 311 600 338 590 342"/>
+      <path d="M582 335C568 321 569 301 578 292C589 281 602 285 605 300" stroke-width="5"/>
+      <path d="M605 287 580 252 503 165 592 240 606 268" stroke-width="5.5"/>
+      <path d="M606 268 626 260" stroke-width="7"/>
+    </g>
+  </defs>
+  <use href="#half"/>
+  <use href="#half" transform="translate(1252 0) scale(-1 1)"/>
+</svg>

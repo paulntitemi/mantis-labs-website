@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 53" role="img" aria-label="MANTIS">
+  <!-- Geometric wordmark traced from the supplied blueprint; A has no crossbar. -->
+  <g stroke="#f2f6f7" fill="none" stroke-width="5.1" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M4 48V5L29 30 54 5V48"/>
+    <path d="M75 48 100 5 125 48"/>
+    <path d="M145 48V5L188 48V5"/>
+    <path d="M207 5H249M228 5V48"/>
+    <path d="M269 5V48"/>
+    <path d="M333 9C326 3 313 3 306 8C295 16 303 24 314 26L323 29C339 33 339 43 329 48C320 52 308 49 299 43"/>
+  </g>
+</svg>
